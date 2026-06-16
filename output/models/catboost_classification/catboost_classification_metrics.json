@@ -1,0 +1,12 @@
+{
+  "train_accuracy": 0.7828571428571428,
+  "train_precision": 0.8245033112582781,
+  "train_recall": 0.7155172413793104,
+  "train_f1": 0.7661538461538462,
+  "train_score": 0.7828571428571428,
+  "validation_accuracy": 0.76,
+  "validation_precision": 0.8208955223880597,
+  "validation_recall": 0.6962025316455697,
+  "validation_f1": 0.7534246575342466,
+  "validation_score": 0.76
+}

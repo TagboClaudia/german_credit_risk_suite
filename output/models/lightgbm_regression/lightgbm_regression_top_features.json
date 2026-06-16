@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "Loan_Amount_Requested_EUR",
+    "importance": 677,
+    "importance_normalized": 0.24007092198581562
+  },
+  {
+    "feature": "Interest_Rate_Proposed_pct",
+    "importance": 297,
+    "importance_normalized": 0.10531914893617021
+  },
+  {
+    "feature": "Income_CreditScore_Interaction",
+    "importance": 197,
+    "importance_normalized": 0.0698581560283688
+  },
+  {
+    "feature": "Employment_Years",
+    "importance": 181,
+    "importance_normalized": 0.06418439716312056
+  },
+  {
+    "feature": "Loan_Amount_Sqrt",
+    "importance": 176,
+    "importance_normalized": 0.062411347517730496
+  },
+  {
+    "feature": "Total_Debt_EUR",
+    "importance": 155,
+    "importance_normalized": 0.0549645390070922
+  },
+  {
+    "feature": "Debt_to_Income_Ratio",
+    "importance": 140,
+    "importance_normalized": 0.04964539007092199
+  },
+  {
+    "feature": "Monthly_Income_EUR",
+    "importance": 130,
+    "importance_normalized": 0.04609929078014184
+  },
+  {
+    "feature": "Loan_to_Income_Ratio",
+    "importance": 127,
+    "importance_normalized": 0.045035460992907804
+  },
+  {
+    "feature": "Debt_to_Income_Log",
+    "importance": 113,
+    "importance_normalized": 0.040070921985815605
+  },
+  {
+    "feature": "Age_Employment_Interaction",
+    "importance": 92,
+    "importance_normalized": 0.032624113475177303
+  },
+  {
+    "feature": "Loan_to_Income_Scaled",
+    "importance": 86,
+    "importance_normalized": 0.03049645390070922
+  },
+  {
+    "feature": "Age_to_Income",
+    "importance": 71,
+    "importance_normalized": 0.02517730496453901
+  },
+  {
+    "feature": "Credit_Card_Utilization_pct",
+    "importance": 44,
+    "importance_normalized": 0.015602836879432624
+  },
+  {
+    "feature": "Existing_Loan_to_Income",
+    "importance": 43,
+    "importance_normalized": 0.01524822695035461
+  },
+  {
+    "feature": "Combined_Risk_Score",
+    "importance": 32,
+    "importance_normalized": 0.011347517730496455
+  },
+  {
+    "feature": "Loan_Duration_Months",
+    "importance": 29,
+    "importance_normalized": 0.01028368794326241
+  },
+  {
+    "feature": "Savings_Account_Balance_EUR",
+    "importance": 28,
+    "importance_normalized": 0.009929078014184398
+  },
+  {
+    "feature": "Dependents_Income_Ratio",
+    "importance": 26,
+    "importance_normalized": 0.009219858156028368
+  },
+  {
+    "feature": "Age",
+    "importance": 25,
+    "importance_normalized": 0.008865248226950355
+  }
+]

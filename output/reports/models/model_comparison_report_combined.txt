@@ -1,0 +1,65 @@
+====================================================================================================
+GERMAN CREDIT RISK SUITE - COMBINED MODEL REPORT
+====================================================================================================
+Generated: 2026-06-15 20:54:14
+Random Seed: 42
+====================================================================================================
+
+1. CLASSIFICATION RESULTS
+------------------------------------------------------------
+Best Model: xgboost_classification
+Best Score: 0.7600
+Training Time: 0.83 seconds
+Visualizations: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/figures/model_evaluation/classification
+
+   XGBOOST Metrics:
+      Train Score: 0.9785714285714285
+      Validation Score: 0.76
+
+   LIGHTGBM Metrics:
+      Train Score: 0.8
+      Validation Score: 0.7466666666666667
+
+   CATBOOST Metrics:
+      Train Score: 0.7828571428571428
+      Validation Score: 0.76
+
+2. REGRESSION RESULTS
+------------------------------------------------------------
+Best Model: xgboost_regression
+Best Score: 0.9999
+Training Time: 1.20 seconds
+Visualizations: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/figures/model_evaluation/regression
+
+   XGBOOST Metrics:
+      Train Score: 0.9999353885650635
+
+   LIGHTGBM Metrics:
+      Train Score: 0.9823036843678049
+
+   CATBOOST Metrics:
+      Train Score: 0.988805582329196
+
+3. SAVED MODEL LOCATIONS
+------------------------------------------------------------
+
+CLASSIFICATION Models:
+   - xgboost_classification/ (Directory)
+   - lightgbm_classification/ (Directory)
+   - catboost_classification/ (Directory)
+
+REGRESSION Models:
+   - xgboost_regression/ (Directory)
+   - lightgbm_regression/ (Directory)
+   - catboost_regression/ (Directory)
+
+4. VISUALIZATION FILES
+------------------------------------------------------------
+
+CLASSIFICATION:
+
+REGRESSION:
+
+====================================================================================================
+END OF COMBINED REPORT
+====================================================================================================

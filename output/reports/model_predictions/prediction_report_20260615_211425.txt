@@ -1,0 +1,131 @@
+====================================================================================================
+GERMAN CREDIT RISK SUITE - PROFESSIONAL PREDICTION REPORT
+====================================================================================================
+Report Generated: 2026-06-15 21:14:25
+Model Type: CATBOOST
+Task Type: CLASSIFICATION
+Total Customers: 4
+Model Path: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/catboost_classification/catboost_classification.joblib
+====================================================================================================
+
+1. EXECUTIVE SUMMARY
+------------------------------------------------------------
+Total Applications Processed: 4
+Approved: 4 (100.0%)
+Rejected: 0 (0.0%)
+Average Approval Probability: 53.95%
+
+Risk Distribution:
+   • MODERATE RISK: 4 (100.0%)
+
+2. INDIVIDUAL CUSTOMER REPORTS
+====================================================================================================
+
+================================================================================
+Customer 1: CUST_001
+================================================================================
+
+📊 CREDIT PROFILE:
+   Credit Score: 720 (Good)
+   Risk Category: Low Risk
+   DTI Level: Good
+   Late Payments: Excellent (No late payments)
+   Employment: Stable
+   Loan Burden: Moderate Burden
+
+🎯 DECISION:
+   ✅ APPROVED
+   Probability: 54.6%
+   Risk Level: MODERATE RISK
+   Recommendation: ⚠️ Review required - Consider higher interest rate or additional collateral
+
+💡 EXPLANATION:
+   Loan application APPROVED with 54.6% confidence based on credit profile.
+
+================================================================================
+Customer 2: CUST_002
+================================================================================
+
+📊 CREDIT PROFILE:
+   Credit Score: 580 (Fair)
+   Risk Category: Medium-High Risk
+   DTI Level: Elevated
+   Late Payments: Moderate (3-4 late payments)
+   Employment: Moderately Stable
+   Loan Burden: High Burden
+
+🎯 DECISION:
+   ✅ APPROVED
+   Probability: 52.1%
+   Risk Level: MODERATE RISK
+   Recommendation: ⚠️ Review required - Consider higher interest rate or additional collateral
+
+💡 EXPLANATION:
+   Loan application APPROVED with 52.1% confidence based on credit profile.
+
+================================================================================
+Customer 3: CUST_003
+================================================================================
+
+📊 CREDIT PROFILE:
+   Credit Score: 810 (Excellent)
+   Risk Category: Low Risk
+   DTI Level: Excellent
+   Late Payments: Excellent (No late payments)
+   Employment: Very Stable
+   Loan Burden: High Burden
+
+🎯 DECISION:
+   ✅ APPROVED
+   Probability: 54.6%
+   Risk Level: MODERATE RISK
+   Recommendation: ⚠️ Review required - Consider higher interest rate or additional collateral
+
+💡 EXPLANATION:
+   Loan application APPROVED with 54.6% confidence based on credit profile.
+
+================================================================================
+Customer 4: CUST_004
+================================================================================
+
+📊 CREDIT PROFILE:
+   Credit Score: 650 (Fair)
+   Risk Category: Medium-Low Risk
+   DTI Level: Good
+   Late Payments: Minor (1-2 late payments)
+   Employment: Very Stable
+   Loan Burden: Very High Burden
+
+🎯 DECISION:
+   ✅ APPROVED
+   Probability: 54.6%
+   Risk Level: MODERATE RISK
+   Recommendation: ⚠️ Review required - Consider higher interest rate or additional collateral
+
+💡 EXPLANATION:
+   Loan application APPROVED with 54.6% confidence based on credit profile.
+
+====================================================================================================
+3. MODEL INFORMATION
+====================================================================================================
+Model Type: CATBOOST
+Task Type: CLASSIFICATION
+Number of Features: 33
+Model Path: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/catboost_classification/catboost_classification.joblib
+
+4. GLOBAL FEATURE IMPORTANCE (Top 10)
+------------------------------------------------------------
+    1. Credit_Score_Squared                          37.108795
+    2. Credit_Worthiness                             27.219166
+    3. Internal_Credit_Score                         12.318598
+    4. Years_At_Current_Address                      5.279437
+    5. Loan_Amount_Sqrt                              4.209304
+    6. Credit_Card_Utilization_pct                   2.317869
+    7. Dependents                                    2.025723
+    8. Checking_Account_Balance_EUR                  2.001690
+    9. Age                                           1.886675
+   10. Financial_Burden_Score                        1.512233
+
+====================================================================================================
+END OF PROFESSIONAL PREDICTION REPORT
+====================================================================================================

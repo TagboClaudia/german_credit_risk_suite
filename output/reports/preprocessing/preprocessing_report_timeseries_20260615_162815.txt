@@ -1,0 +1,144 @@
+====================================================================================================
+GERMAN CREDIT RISK SUITE - PREPROCESSING REPORT (TIMESERIES)
+====================================================================================================
+Report Generated: 2026-06-15 16:28:15
+Report Version: 2.0
+Preprocessing Status: SUCCESS
+Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+====================================================================================================
+
+====================================================================================================
+1. PREPROCESSING CONFIGURATION
+====================================================================================================
+Numerical Imputation: median
+Categorical Imputation: mode
+Max Missing Percentage: 50.0%
+Outlier Handling: Disabled
+Remove Constant Features: False
+Correlation Threshold: 0.95
+Random Seed: 42
+
+====================================================================================================
+2. DATASET TRANSFORMATION SUMMARY
+====================================================================================================
+
+2.1 TRAINING SET:
+----------------------------------------------------------------------------------------------------
+Before Preprocessing: 1000 rows × 5 columns
+After Preprocessing:  1000 rows × 5 columns
+Rows Removed: 0
+Columns Removed: 0
+Memory Usage Before: 0.15 MB
+Memory Usage After: 0.15 MB
+
+====================================================================================================
+3. COLUMN ANALYSIS (BEFORE PREPROCESSING)
+====================================================================================================
+
+3.1 COLUMN LIST:
+----------------------------------------------------------------------------------------------------
+  1. Application_Date                    | dtype: datetime64[ns]  | unique: 536    | nulls:    0 (0.0%)
+  2. Year                                | dtype: int64           | unique: 3      | nulls:    0 (0.0%)
+  3. Month                               | dtype: int64           | unique: 12     | nulls:    0 (0.0%)
+  4. Quarter                             | dtype: object          | unique: 4      | nulls:    0 (0.0%)
+  5. Season                              | dtype: object          | unique: 4      | nulls:    0 (0.0%)
+
+3.2 DATA TYPE SUMMARY:
+----------------------------------------------------------------------------------------------------
+   int64: 2 columns
+   object: 2 columns
+   datetime64[ns]: 1 columns
+
+3.3 NUMERIC COLUMNS STATISTICS (2 columns):
+----------------------------------------------------------------------------------------------------
+Column                                       Min          Max         Mean          Std          25%          50%          75%
+----------------------------------------------------------------------------------------------------
+Year                                     2024.00      2026.00      2024.96         0.71      2024.00      2025.00      2025.00
+Month                                       1.00        12.00         6.44         3.51         4.00         6.00        10.00
+
+3.4 CATEGORICAL COLUMNS STATISTICS (2 columns):
+----------------------------------------------------------------------------------------------------
+   Quarter: 4 unique values | Top: Q2:278, Q4:261, Q1:248
+   Season: 4 unique values | Top: Spring:267, Winter:257, Fall:241
+
+3.5 MISSING VALUES: None detected
+
+====================================================================================================
+4. PREPROCESSING OPERATIONS PERFORMED
+====================================================================================================
+
+4.1 MISSING VALUE HANDLING:
+----------------------------------------------------------------------------------------------------
+Total Missing Values Before: 0
+Total Missing Values After: 0
+Missing Values Handled: 0
+
+====================================================================================================
+5. TARGET VARIABLE ANALYSIS
+====================================================================================================
+
+====================================================================================================
+6. DATA QUALITY SUMMARY
+====================================================================================================
+
+Duplicate Rows:
+   Training Set: 464 duplicates
+
+Missing Values Summary:
+   Training Set: 0 total missing values
+
+====================================================================================================
+7. FILES GENERATED
+====================================================================================================
+
+7.1 PROCESSED DATA FILES (data/processed/):
+----------------------------------------------------------------------------------------------------
+   1. train_before_preprocessing.csv           (56.03 KB)
+   2. train_after_preprocessing.csv            (59.54 KB)
+   3. validation_before_preprocessing.csv      (25.66 KB)
+   4. validation_after_preprocessing.csv       (26.20 KB)
+   5. test_before_preprocessing.csv            (11.63 KB)
+   6. test_after_preprocessing.csv             (12.17 KB)
+
+7.2 REPORT FILES:
+----------------------------------------------------------------------------------------------------
+   1. output/reports/preprocessing/preprocessing_report_timeseries_20260615_162815.txt (0.00 KB)
+   2. output/reports/data_quality/*_quality_report.html
+   3. output/reports/missing_values/*_missing_report.csv
+   4. output/reports/outliers/*_outlier_comparison.png
+   5. output/reports/features/*_correlation_matrix.png
+   6. output/reports/preprocessing_summary/*_summary.html
+
+====================================================================================================
+8. SYSTEM INFORMATION
+====================================================================================================
+
+Python Version: 3.10.19 (main, Oct  9 2025, 15:25:03) [Clang 17.0.0 (clang-1700.0.13.3)]
+Pandas Version: 2.3.3
+NumPy Version: 2.2.6
+
+System Information:
+   Platform: darwin
+   Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+   Data Raw: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/data/raw
+   Data Processed: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/data/processed
+   Output Dir: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output
+   Reports Dir: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/reports
+
+Preprocessing Status:
+   Data Loading: SUCCESS
+   Missing Value Handling: SUCCESS
+   Outlier Treatment: SKIPPED
+   Feature Consistency: SUCCESS
+   File Saving: SUCCESS
+
+Warnings/Errors:
+   None detected
+
+====================================================================================================
+9. RECOMMENDATIONS FOR MODELING
+====================================================================================================
+
+====================================================================================================
+END OF PREPROCESSING REPORT
+====================================================================================================

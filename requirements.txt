@@ -1,0 +1,30 @@
+shap
+# Core Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# CLI Interface
+click>=8.1.0
+
+# Machine Learning & Data Splitting
+scikit-learn>=1.2.0
+xgboost>=1.7.0
+lightgbm>=3.3.0
+catboost>=1.2.0
+
+# Visualization (for EDA module)
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Time Series Analysis (for EDA autocorrelation plots)
+statsmodels>=0.13.0
+
+# Optional but recommended for better performance
+scipy>=1.9.0
+
+# Utilities
+joblib>=1.2.0
+pyyaml>=6.0
+
+# Progress bars
+tqdm>=4.65.0

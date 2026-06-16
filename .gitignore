@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.cover
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+output/logs/*.log
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Secrets
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+.env.local
+secrets/
+credentials/
+
+# Pycache and mypy
+.mypy_cache/
+.pyre/
+.pytype/
+dmypy.json
+
+# Sphinx docs
+docs/_build/
+
+# DATA AND OUTPUT FILES ARE TRACKED FOR REPRODUCIBILITY
+# data/raw/*.csv        ✓ TRACKED
+# data/processed/*.csv  ✓ TRACKED
+# output/models/**/*    ✓ TRACKED
+# output/reports/**/*   ✓ TRACKED
+# output/figures/**/*   ✓ TRACKED

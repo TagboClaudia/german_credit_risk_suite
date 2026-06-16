@@ -1,0 +1,19 @@
+{
+  "dataset": "validation",
+  "timestamp": "2026-06-15 16:46:57",
+  "initial_shape": [
+    150,
+    33
+  ],
+  "final_shape": [
+    150,
+    33
+  ],
+  "rows_removed": 0,
+  "columns_removed": 0,
+  "features_removed": [
+    "Data_Split"
+  ],
+  "missing_values_before": 57,
+  "missing_values_after": 0
+}

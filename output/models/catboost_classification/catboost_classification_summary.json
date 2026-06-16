@@ -1,0 +1,70 @@
+{
+  "model_name": "catboost",
+  "task_type": "classification",
+  "model_type": "catboost",
+  "n_features": 33,
+  "metrics": {
+    "train_accuracy": 0.7828571428571428,
+    "train_precision": 0.8245033112582781,
+    "train_recall": 0.7155172413793104,
+    "train_f1": 0.7661538461538462,
+    "train_score": 0.7828571428571428,
+    "validation_accuracy": 0.76,
+    "validation_precision": 0.8208955223880597,
+    "validation_recall": 0.6962025316455697,
+    "validation_f1": 0.7534246575342466,
+    "validation_score": 0.76
+  },
+  "top_features": [
+    {
+      "feature": "Credit_Score_Squared",
+      "importance": 37.10879515539502,
+      "importance_normalized": 0.37108795155395013
+    },
+    {
+      "feature": "Credit_Worthiness",
+      "importance": 27.219166032433012,
+      "importance_normalized": 0.27219166032433006
+    },
+    {
+      "feature": "Internal_Credit_Score",
+      "importance": 12.318597515580176,
+      "importance_normalized": 0.12318597515580172
+    },
+    {
+      "feature": "Years_At_Current_Address",
+      "importance": 5.279436549957069,
+      "importance_normalized": 0.05279436549957067
+    },
+    {
+      "feature": "Loan_Amount_Sqrt",
+      "importance": 4.209304196184656,
+      "importance_normalized": 0.042093041961846545
+    },
+    {
+      "feature": "Credit_Card_Utilization_pct",
+      "importance": 2.317868541461489,
+      "importance_normalized": 0.02317868541461488
+    },
+    {
+      "feature": "Dependents",
+      "importance": 2.0257234255429344,
+      "importance_normalized": 0.02025723425542934
+    },
+    {
+      "feature": "Checking_Account_Balance_EUR",
+      "importance": 2.0016896405954494,
+      "importance_normalized": 0.020016896405954488
+    },
+    {
+      "feature": "Age",
+      "importance": 1.886675474180559,
+      "importance_normalized": 0.018866754741805585
+    },
+    {
+      "feature": "Financial_Burden_Score",
+      "importance": 1.5122325324707635,
+      "importance_normalized": 0.015122325324707631
+    }
+  ]
+}

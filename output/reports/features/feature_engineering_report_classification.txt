@@ -1,0 +1,152 @@
+====================================================================================================
+GERMAN CREDIT RISK SUITE - FEATURE ENGINEERING REPORT (CLASSIFICATION)
+====================================================================================================
+Report Generated: 2026-06-15 18:48:56
+Report Version: 1.0
+Status: SUCCESS
+Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+====================================================================================================
+
+====================================================================================================
+1. FEATURE ENGINEERING SUMMARY
+====================================================================================================
+Original Features: 56
+Engineered Features Created: 72
+Total Features After Engineering: 56
+Selected Features (Consensus): 33
+Features Removed by Selection: 23
+
+====================================================================================================
+2. ENGINEERED FEATURES CREATED
+====================================================================================================
+     1. Debt_to_Income_Ratio_Scaled
+     2. Debt_to_Income_Log
+     3. Loan_to_Income_Scaled
+     4. Existing_Loan_to_Income
+     5. Credit_Utilization_Squared
+     6. Age_to_Income
+     7. Age_Employment_Interaction
+     8. Income_CreditScore_Interaction
+     9. Late_Payment_Loan_Interaction
+    10. Dependents_Income_Ratio
+    11. Age_Squared
+    12. Age_Cubed
+    13. Credit_Score_Squared
+    14. Loan_Amount_Log
+    15. Loan_Amount_Sqrt
+    16. Age_Group
+    17. Income_Group
+    18. Credit_Score_Group
+    19. DTI_Group
+    20. Total_Accounts
+    21. Financial_Burden_Score
+    22. Credit_Worthiness
+    23. Combined_Risk_Score
+    24. Payment_History_Score
+    25. Debt_to_Income_Ratio_Scaled
+    26. Debt_to_Income_Log
+    27. Loan_to_Income_Scaled
+    28. Existing_Loan_to_Income
+    29. Credit_Utilization_Squared
+    30. Age_to_Income
+    31. Age_Employment_Interaction
+    32. Income_CreditScore_Interaction
+    33. Late_Payment_Loan_Interaction
+    34. Dependents_Income_Ratio
+    35. Age_Squared
+    36. Age_Cubed
+    37. Credit_Score_Squared
+    38. Loan_Amount_Log
+    39. Loan_Amount_Sqrt
+    40. Age_Group
+    41. Income_Group
+    42. Credit_Score_Group
+    43. DTI_Group
+    44. Total_Accounts
+    45. Financial_Burden_Score
+    46. Credit_Worthiness
+    47. Combined_Risk_Score
+    48. Payment_History_Score
+    49. Debt_to_Income_Ratio_Scaled
+    50. Debt_to_Income_Log
+    51. Loan_to_Income_Scaled
+    52. Existing_Loan_to_Income
+    53. Credit_Utilization_Squared
+    54. Age_to_Income
+    55. Age_Employment_Interaction
+    56. Income_CreditScore_Interaction
+    57. Late_Payment_Loan_Interaction
+    58. Dependents_Income_Ratio
+    59. Age_Squared
+    60. Age_Cubed
+    61. Credit_Score_Squared
+    62. Loan_Amount_Log
+    63. Loan_Amount_Sqrt
+    64. Age_Group
+    65. Income_Group
+    66. Credit_Score_Group
+    67. DTI_Group
+    68. Total_Accounts
+    69. Financial_Burden_Score
+    70. Credit_Worthiness
+    71. Combined_Risk_Score
+    72. Payment_History_Score
+
+====================================================================================================
+3. SELECTED FEATURES (CONSENSUS)
+====================================================================================================
+     1. Credit_Score_Squared
+     2. Internal_Credit_Score
+     3. Credit_Worthiness
+     4. Income_CreditScore_Interaction
+     5. Has_Existing_Loan
+     6. Monthly_Income_EUR
+     7. Age
+     8. Age_Squared
+     9. Has_Other_Bank_Accounts
+    10. Loan_Duration_Months
+    11. Dependents
+    12. Num_Closed_Accounts_Last_Year
+    13. Age_to_Income
+    14. Checking_Account_Balance_EUR
+    15. Num_Late_Payments_Last_2Y
+    16. Existing_Loan_to_Income
+    17. Loan_Amount_Log
+    18. Loan_Amount_Requested_EUR
+    19. Loan_Amount_Sqrt
+    20. Property_Value_EUR
+    21. Debt_to_Income_Log
+    22. Debt_to_Income_Ratio_Scaled
+    23. Debt_to_Income_Ratio
+    24. Total_Accounts
+    25. Combined_Risk_Score
+    26. Financial_Burden_Score
+    27. Interest_Rate_Proposed_pct
+    28. Employment_Years
+    29. Years_At_Current_Address
+    30. Credit_Card_Utilization_pct
+    31. Savings_Account_Balance_EUR
+    32. Total_Debt_EUR
+    33. Age_Employment_Interaction
+
+====================================================================================================
+4. DATASET STATISTICS
+====================================================================================================
+Training Samples: 700
+Features Before Selection: 56
+Features After Selection: 33
+
+Target Distribution:
+   Rejected (0): 352 (50.3%)
+   Approved (1): 348 (49.7%)
+
+====================================================================================================
+5. RECOMMENDATIONS
+====================================================================================================
+• Use the reduced dataset (33 features) for faster training
+• The engineered features capture ratio, interaction, and risk score information
+• Consider further feature selection based on model-specific importance
+
+====================================================================================================
+END OF FEATURE ENGINEERING REPORT
+====================================================================================================

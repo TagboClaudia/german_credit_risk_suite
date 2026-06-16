@@ -1,0 +1,297 @@
+====================================================================================================
+GERMAN CREDIT RISK SUITE - PREPROCESSING REPORT (CLASSIFICATION)
+====================================================================================================
+Report Generated: 2026-06-15 16:46:57
+Report Version: 2.0
+Preprocessing Status: SUCCESS
+Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+====================================================================================================
+
+====================================================================================================
+1. PREPROCESSING CONFIGURATION
+====================================================================================================
+Numerical Imputation: median
+Categorical Imputation: mode
+Max Missing Percentage: 50.0%
+Outlier Handling: Enabled
+Outlier Method: iqr
+Outlier Treatment: winsorize
+IQR Multiplier: 1.5
+Remove Constant Features: True
+Correlation Threshold: 0.95
+Random Seed: 42
+
+====================================================================================================
+2. DATASET TRANSFORMATION SUMMARY
+====================================================================================================
+
+2.1 TRAINING SET:
+----------------------------------------------------------------------------------------------------
+Before Preprocessing: 700 rows × 33 columns
+After Preprocessing:  700 rows × 33 columns
+Rows Removed: 0
+Columns Removed: 0
+Memory Usage Before: 0.51 MB
+Memory Usage After: 0.51 MB
+
+2.2 VALIDATION SET:
+----------------------------------------------------------------------------------------------------
+Before Preprocessing: 150 rows × 33 columns
+After Preprocessing:  150 rows × 33 columns
+Rows Removed: 0
+Columns Removed: 0
+
+2.3 TEST SET:
+----------------------------------------------------------------------------------------------------
+Before Preprocessing: 150 rows × 33 columns
+After Preprocessing:  150 rows × 33 columns
+Rows Removed: 0
+Columns Removed: 0
+
+====================================================================================================
+3. COLUMN ANALYSIS (BEFORE PREPROCESSING)
+====================================================================================================
+
+3.1 COLUMN LIST:
+----------------------------------------------------------------------------------------------------
+  1. Customer_ID                         | dtype: object          | unique: 700    | nulls:    0 (0.0%)
+  2. Age                                 | dtype: int64           | unique: 57     | nulls:    0 (0.0%)
+  3. Gender                              | dtype: object          | unique: 2      | nulls:    0 (0.0%)
+  4. Marital_Status                      | dtype: object          | unique: 4      | nulls:   20 (2.9%)
+  5. Dependents                          | dtype: int64           | unique: 5      | nulls:    0 (0.0%)
+  6. Employment_Years                    | dtype: float64         | unique: 51     | nulls:   45 (6.4%)
+  7. Job_Type                            | dtype: object          | unique: 6      | nulls:   20 (2.9%)
+  8. Monthly_Income_EUR                  | dtype: int64           | unique: 17     | nulls:    0 (0.0%)
+  9. Housing_Type                        | dtype: object          | unique: 4      | nulls:   13 (1.9%)
+ 10. Property_Value_EUR                  | dtype: float64         | unique: 11     | nulls:   33 (4.7%)
+ 11. Years_At_Current_Address            | dtype: int64           | unique: 29     | nulls:    0 (0.0%)
+ 12. Has_Existing_Loan                   | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 13. Credit_Card_Utilization_pct         | dtype: float64         | unique: 462    | nulls:   38 (5.4%)
+ 14. Num_Closed_Accounts_Last_Year       | dtype: int64           | unique: 6      | nulls:    0 (0.0%)
+ 15. Num_Late_Payments_Last_2Y           | dtype: float64         | unique: 7      | nulls:   39 (5.6%)
+ 16. Savings_Account_Balance_EUR         | dtype: float64         | unique: 17     | nulls:   32 (4.6%)
+ 17. Checking_Account_Balance_EUR        | dtype: float64         | unique: 8      | nulls:   35 (5.0%)
+ 18. Has_Other_Bank_Accounts             | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 19. Loan_Purpose                        | dtype: object          | unique: 8      | nulls:    0 (0.0%)
+ 20. Loan_Duration_Months                | dtype: int64           | unique: 8      | nulls:    0 (0.0%)
+ 21. Interest_Rate_Proposed_pct          | dtype: float64         | unique: 488    | nulls:    0 (0.0%)
+ 22. Internal_Credit_Score               | dtype: int64           | unique: 393    | nulls:    0 (0.0%)
+ 23. Previous_Default_Flag               | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 24. Branch_Code                         | dtype: object          | unique: 10     | nulls:    0 (0.0%)
+ 25. Loan_Advisor_ID                     | dtype: object          | unique: 30     | nulls:    0 (0.0%)
+ 26. Existing_Loan_Amount_EUR            | dtype: float64         | unique: 264    | nulls:   35 (5.0%)
+ 27. Existing_Loan_Remaining_Months      | dtype: int64           | unique: 59     | nulls:    0 (0.0%)
+ 28. Total_Debt_EUR                      | dtype: int64           | unique: 700    | nulls:    0 (0.0%)
+ 29. Debt_to_Income_Ratio                | dtype: float64         | unique: 699    | nulls:    0 (0.0%)
+ 30. Loan_Amount_Requested_EUR           | dtype: int64           | unique: 693    | nulls:    0 (0.0%)
+ 31. Loan_to_Income_Ratio                | dtype: float64         | unique: 674    | nulls:    0 (0.0%)
+ 32. Data_Split                          | dtype: object          | unique: 1      | nulls:    0 (0.0%)
+ 33. Credit_Approved                     | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+
+3.2 DATA TYPE SUMMARY:
+----------------------------------------------------------------------------------------------------
+   int64: 14 columns
+   float64: 10 columns
+   object: 9 columns
+
+3.3 NUMERIC COLUMNS STATISTICS (24 columns):
+----------------------------------------------------------------------------------------------------
+Column                                       Min          Max         Mean          Std          25%          50%          75%
+----------------------------------------------------------------------------------------------------
+Age                                        18.00        74.00        46.15        15.98        33.00        46.00        60.00
+Dependents                                  0.00         4.00         1.28         1.16         0.00         1.00         2.00
+Employment_Years                            0.00        50.00        17.15        14.71         4.50        13.00        28.00
+Monthly_Income_EUR                       1200.00     15000.00      3232.86      2432.25      1800.00      2500.00      4000.00
+Property_Value_EUR                      50000.00   1000000.00    180734.63    168447.42     75000.00    100000.00    200000.00
+Years_At_Current_Address                    1.00        29.00        15.43         8.39         8.00        15.00        23.00
+Has_Existing_Loan                           0.00         1.00         0.39         0.49         0.00         0.00         1.00
+Credit_Card_Utilization_pct                 0.20        95.00        48.52        27.22        25.92        48.70        72.72
+Num_Closed_Accounts_Last_Year               0.00         5.00         0.82         1.25         0.00         0.00         1.00
+Num_Late_Payments_Last_2Y                   0.00         6.00         0.54         1.13         0.00         0.00         1.00
+Savings_Account_Balance_EUR                 0.00    150000.00     15331.59     30779.77       500.00      1500.00     10000.00
+Checking_Account_Balance_EUR             -500.00     20000.00      2393.98      4087.85         0.00      1000.00      2500.00
+Has_Other_Bank_Accounts                     0.00         1.00         0.59         0.49         0.00         1.00         1.00
+Loan_Duration_Months                        6.00        72.00        26.82        16.73        12.00        24.00        36.00
+Interest_Rate_Proposed_pct                  3.52        12.50         8.06         2.59         5.86         8.01        10.24
+Internal_Credit_Score                     300.00       849.00       581.45       156.77       448.75       587.00       711.25
+Previous_Default_Flag                       0.00         1.00         0.15         0.36         0.00         0.00         0.00
+Existing_Loan_Amount_EUR                    0.00     24990.00      5219.96      7862.10         0.00         0.00      9997.00
+Existing_Loan_Remaining_Months              0.00        59.00        12.24        18.72         0.00         0.00        24.00
+Total_Debt_EUR                             37.00    531756.00     59505.57     68004.97     19496.00     39976.50     72784.00
+
+3.4 CATEGORICAL COLUMNS STATISTICS (9 columns):
+----------------------------------------------------------------------------------------------------
+   Customer_ID: 700 unique values | Top: CUST00001:1, CUST00676:1, CUST00666:1
+   Gender: 2 unique values | Top: Male:501, Female:199
+   Marital_Status: 4 unique values | Top: Single:299, Married:282, Divorced:65
+   Job_Type: 6 unique values | Top: Skilled:246, Unskilled:141, Management:118
+   Housing_Type: 4 unique values | Top: Own:397, Rent:216, Free:62
+   Loan_Purpose: 8 unique values | Top: Car:153, Furniture/Equipment:138, Radio/TV:117
+   Branch_Code: 10 unique values | Top: BR009:91, BR005:83, BR001:78
+   Loan_Advisor_ID: 30 unique values | Top: LA017:31, LA001:30, LA012:29
+   Data_Split: 1 unique values | Top: train:700
+
+3.5 MISSING VALUES DETAIL (10 columns with nulls):
+----------------------------------------------------------------------------------------------------
+   Marital_Status: 20 missing (2.9%)
+   Employment_Years: 45 missing (6.4%)
+   Job_Type: 20 missing (2.9%)
+   Housing_Type: 13 missing (1.9%)
+   Property_Value_EUR: 33 missing (4.7%)
+   Credit_Card_Utilization_pct: 38 missing (5.4%)
+   Num_Late_Payments_Last_2Y: 39 missing (5.6%)
+   Savings_Account_Balance_EUR: 32 missing (4.6%)
+   Checking_Account_Balance_EUR: 35 missing (5.0%)
+   Existing_Loan_Amount_EUR: 35 missing (5.0%)
+
+====================================================================================================
+4. PREPROCESSING OPERATIONS PERFORMED
+====================================================================================================
+
+4.1 MISSING VALUE HANDLING:
+----------------------------------------------------------------------------------------------------
+Total Missing Values Before: 310
+Total Missing Values After: 0
+Missing Values Handled: 310
+
+Columns with missing values handled:
+   Marital_Status: 20 → 0 missing
+   Employment_Years: 45 → 0 missing
+   Job_Type: 20 → 0 missing
+   Housing_Type: 13 → 0 missing
+   Property_Value_EUR: 33 → 0 missing
+   Credit_Card_Utilization_pct: 38 → 0 missing
+   Num_Late_Payments_Last_2Y: 39 → 0 missing
+   Savings_Account_Balance_EUR: 32 → 0 missing
+   Checking_Account_Balance_EUR: 35 → 0 missing
+   Existing_Loan_Amount_EUR: 35 → 0 missing
+
+4.2 OUTLIER DETECTION AND TREATMENT:
+----------------------------------------------------------------------------------------------------
+Detection Method: IQR (Multiplier: 1.5)
+Treatment Method: winsorize
+Columns Treated: 23
+
+Detailed Outlier Treatment per Column:
+   Age: bounds [-7.50, 100.50] - winsorize
+   Dependents: bounds [-3.00, 5.00] - winsorize
+   Employment_Years: bounds [-26.50, 57.50] - winsorize
+   Monthly_Income_EUR: bounds [-1500.00, 7300.00] - winsorize
+   Property_Value_EUR: bounds [-112500.00, 387500.00] - winsorize
+   Years_At_Current_Address: bounds [-14.50, 45.50] - winsorize
+   Has_Existing_Loan: bounds [-1.50, 2.50] - winsorize
+   Credit_Card_Utilization_pct: bounds [-39.45, 137.75] - winsorize
+   Num_Closed_Accounts_Last_Year: bounds [-1.50, 2.50] - winsorize
+   Num_Late_Payments_Last_2Y: bounds [-1.50, 2.50] - winsorize
+   Savings_Account_Balance_EUR: bounds [-13750.00, 24250.00] - winsorize
+   Checking_Account_Balance_EUR: bounds [-3750.00, 6250.00] - winsorize
+   Has_Other_Bank_Accounts: bounds [-1.50, 2.50] - winsorize
+   Loan_Duration_Months: bounds [-24.00, 72.00] - winsorize
+   Interest_Rate_Proposed_pct: bounds [-0.72, 16.81] - winsorize
+   Internal_Credit_Score: bounds [55.00, 1105.00] - winsorize
+   Previous_Default_Flag: bounds [0.00, 0.00] - winsorize
+   Existing_Loan_Amount_EUR: bounds [-13846.88, 23078.12] - winsorize
+   Existing_Loan_Remaining_Months: bounds [-36.00, 60.00] - winsorize
+   Total_Debt_EUR: bounds [-60436.00, 152716.00] - winsorize
+   Debt_to_Income_Ratio: bounds [-1730.38, 5373.23] - winsorize
+   Loan_Amount_Requested_EUR: bounds [-14653.00, 38391.00] - winsorize
+   Loan_to_Income_Ratio: bounds [-301.22, 1173.38] - winsorize
+
+4.3 FEATURE CONSISTENCY CHECKS:
+----------------------------------------------------------------------------------------------------
+Constant Features Removed: Data_Split
+
+High Cardinality Features Detected:
+   Customer_ID: 700 unique values (100.0%)
+
+====================================================================================================
+5. TARGET VARIABLE ANALYSIS
+====================================================================================================
+
+5.1 CLASSIFICATION TARGET: Credit_Approved
+----------------------------------------------------------------------------------------------------
+Before Preprocessing:
+   Rejected (0): 352 (50.3%)
+   Approved (1): 348 (49.7%)
+
+After Preprocessing:
+   Rejected (0): 352 (50.3%)
+   Approved (1): 348 (49.7%)
+
+Data Balance Check: BALANCED
+Approval Rate: 49.7%
+
+====================================================================================================
+6. DATA QUALITY SUMMARY
+====================================================================================================
+
+Duplicate Rows:
+   Training Set: 0 duplicates
+   Validation Set: 0 duplicates
+   Test Set: 0 duplicates
+
+Missing Values Summary:
+   Training Set: 310 total missing values
+   Validation Set: 57 total missing values
+   Test Set: 64 total missing values
+
+====================================================================================================
+7. FILES GENERATED
+====================================================================================================
+
+7.1 PROCESSED DATA FILES (data/processed/):
+----------------------------------------------------------------------------------------------------
+   1. train_before_preprocessing.csv           (114.04 KB)
+   2. train_after_preprocessing.csv            (116.83 KB)
+   3. validation_before_preprocessing.csv      (25.66 KB)
+   4. validation_after_preprocessing.csv       (26.20 KB)
+   5. test_before_preprocessing.csv            (24.68 KB)
+   6. test_after_preprocessing.csv             (25.26 KB)
+
+7.2 REPORT FILES:
+----------------------------------------------------------------------------------------------------
+   1. output/reports/preprocessing/preprocessing_report_classification_1.txt (0.00 KB)
+   2. output/reports/data_quality/*_quality_report.html
+   3. output/reports/missing_values/*_missing_report.csv
+   4. output/reports/outliers/*_outlier_comparison.png
+   5. output/reports/features/*_correlation_matrix.png
+   6. output/reports/preprocessing_summary/*_summary.html
+
+====================================================================================================
+8. SYSTEM INFORMATION
+====================================================================================================
+
+Python Version: 3.10.19 (main, Oct  9 2025, 15:25:03) [Clang 17.0.0 (clang-1700.0.13.3)]
+Pandas Version: 2.3.3
+NumPy Version: 2.2.6
+
+System Information:
+   Platform: darwin
+   Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+   Data Raw: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/data/raw
+   Data Processed: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/data/processed
+   Output Dir: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output
+   Reports Dir: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/reports
+
+Preprocessing Status:
+   Data Loading: SUCCESS
+   Missing Value Handling: SUCCESS
+   Outlier Treatment: SUCCESS
+   Feature Consistency: SUCCESS
+   File Saving: SUCCESS
+
+Warnings/Errors:
+   None detected
+
+====================================================================================================
+9. RECOMMENDATIONS FOR MODELING
+====================================================================================================
+
+Classification Task:
+   • Recommended algorithms: XGBoost, LightGBM, CatBoost, RandomForest
+   • Evaluation metrics: Accuracy, Precision, Recall, F1-Score, ROC-AUC
+   • Target is balanced
+
+====================================================================================================
+END OF PREPROCESSING REPORT
+====================================================================================================

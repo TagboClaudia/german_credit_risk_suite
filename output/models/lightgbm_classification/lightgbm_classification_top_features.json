@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "Credit_Score_Squared",
+    "importance": 7,
+    "importance_normalized": 0.4117647058823529
+  },
+  {
+    "feature": "Age_to_Income",
+    "importance": 3,
+    "importance_normalized": 0.17647058823529413
+  },
+  {
+    "feature": "Combined_Risk_Score",
+    "importance": 3,
+    "importance_normalized": 0.17647058823529413
+  },
+  {
+    "feature": "Loan_Amount_Log",
+    "importance": 2,
+    "importance_normalized": 0.11764705882352941
+  },
+  {
+    "feature": "Age_Employment_Interaction",
+    "importance": 1,
+    "importance_normalized": 0.058823529411764705
+  },
+  {
+    "feature": "Interest_Rate_Proposed_pct",
+    "importance": 1,
+    "importance_normalized": 0.058823529411764705
+  },
+  {
+    "feature": "Property_Value_EUR",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Total_Debt_EUR",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Savings_Account_Balance_EUR",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Credit_Card_Utilization_pct",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Years_At_Current_Address",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Employment_Years",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Financial_Burden_Score",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Credit_Worthiness",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Total_Accounts",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Debt_to_Income_Ratio",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Debt_to_Income_Ratio_Scaled",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Debt_to_Income_Log",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Has_Existing_Loan",
+    "importance": 0,
+    "importance_normalized": 0.0
+  },
+  {
+    "feature": "Monthly_Income_EUR",
+    "importance": 0,
+    "importance_normalized": 0.0
+  }
+]

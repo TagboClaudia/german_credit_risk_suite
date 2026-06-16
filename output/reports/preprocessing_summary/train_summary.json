@@ -1,0 +1,17 @@
+{
+  "dataset": "train",
+  "timestamp": "2026-06-15 16:46:57",
+  "initial_shape": [
+    348,
+    32
+  ],
+  "final_shape": [
+    348,
+    32
+  ],
+  "rows_removed": 0,
+  "columns_removed": 0,
+  "features_removed": [],
+  "missing_values_before": 153,
+  "missing_values_after": 0
+}

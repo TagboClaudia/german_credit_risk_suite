@@ -1,0 +1,64 @@
+{
+  "model_name": "lightgbm",
+  "task_type": "regression",
+  "model_type": "lightgbm",
+  "n_features": 33,
+  "metrics": {
+    "train_r2": 0.9823036843678049,
+    "train_rmse": 2015.6744142414075,
+    "train_mae": 641.2420529182936,
+    "train_score": 0.9823036843678049
+  },
+  "top_features": [
+    {
+      "feature": "Loan_Amount_Requested_EUR",
+      "importance": 677,
+      "importance_normalized": 0.24007092198581562
+    },
+    {
+      "feature": "Interest_Rate_Proposed_pct",
+      "importance": 297,
+      "importance_normalized": 0.10531914893617021
+    },
+    {
+      "feature": "Income_CreditScore_Interaction",
+      "importance": 197,
+      "importance_normalized": 0.0698581560283688
+    },
+    {
+      "feature": "Employment_Years",
+      "importance": 181,
+      "importance_normalized": 0.06418439716312056
+    },
+    {
+      "feature": "Loan_Amount_Sqrt",
+      "importance": 176,
+      "importance_normalized": 0.062411347517730496
+    },
+    {
+      "feature": "Total_Debt_EUR",
+      "importance": 155,
+      "importance_normalized": 0.0549645390070922
+    },
+    {
+      "feature": "Debt_to_Income_Ratio",
+      "importance": 140,
+      "importance_normalized": 0.04964539007092199
+    },
+    {
+      "feature": "Monthly_Income_EUR",
+      "importance": 130,
+      "importance_normalized": 0.04609929078014184
+    },
+    {
+      "feature": "Loan_to_Income_Ratio",
+      "importance": 127,
+      "importance_normalized": 0.045035460992907804
+    },
+    {
+      "feature": "Debt_to_Income_Log",
+      "importance": 113,
+      "importance_normalized": 0.040070921985815605
+    }
+  ]
+}

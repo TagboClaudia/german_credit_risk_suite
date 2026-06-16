@@ -1,0 +1,273 @@
+====================================================================================================
+GERMAN CREDIT RISK SUITE - DEBUG GENERATION REPORT
+====================================================================================================
+Report Generated: 2026-06-09 12:05:26
+Report Version: 1.0
+Generator Status: SUCCESS
+Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+====================================================================================================
+
+====================================================================================================
+1. GENERATOR CONFIGURATION
+====================================================================================================
+Generator Class: GermanCreditDataFactory
+Random Seed: 42
+NaN Ratio: 0.05 (5%)
+Train/Val/Test Split: 0.7/0.15/0.15
+Total Samples Requested: 1000
+
+====================================================================================================
+2. STANDARD ML DATASET (CLASSIFICATION & REGRESSION)
+====================================================================================================
+Dataset Shape: 1000 rows × 38 columns
+Time Series Included: False
+Memory Usage: 0.76 MB
+
+2.1 COLUMN LIST:
+----------------------------------------------------------------------------------------------------
+  1. Customer_ID                         | dtype: str             | unique: 1000   | nulls:    0 (0.0%)
+  2. Age                                 | dtype: int64           | unique: 57     | nulls:    0 (0.0%)
+  3. Gender                              | dtype: str             | unique: 2      | nulls:    0 (0.0%)
+  4. Marital_Status                      | dtype: str             | unique: 4      | nulls:   31 (3.1%)
+  5. Dependents                          | dtype: int64           | unique: 5      | nulls:    0 (0.0%)
+  6. Employment_Years                    | dtype: float64         | unique: 51     | nulls:   56 (5.6%)
+  7. Job_Type                            | dtype: str             | unique: 6      | nulls:   27 (2.7%)
+  8. Monthly_Income_EUR                  | dtype: int64           | unique: 17     | nulls:    0 (0.0%)
+  9. Housing_Type                        | dtype: str             | unique: 4      | nulls:   18 (1.8%)
+ 10. Property_Value_EUR                  | dtype: float64         | unique: 11     | nulls:   51 (5.1%)
+ 11. Years_At_Current_Address            | dtype: int64           | unique: 29     | nulls:    0 (0.0%)
+ 12. Has_Existing_Loan                   | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 13. Credit_Card_Utilization_pct         | dtype: float64         | unique: 588    | nulls:   54 (5.4%)
+ 14. Num_Closed_Accounts_Last_Year       | dtype: int64           | unique: 6      | nulls:    0 (0.0%)
+ 15. Num_Late_Payments_Last_2Y           | dtype: float64         | unique: 7      | nulls:   56 (5.6%)
+ 16. Savings_Account_Balance_EUR         | dtype: float64         | unique: 17     | nulls:   43 (4.3%)
+ 17. Checking_Account_Balance_EUR        | dtype: float64         | unique: 8      | nulls:   45 (4.5%)
+ 18. Has_Other_Bank_Accounts             | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 19. Loan_Purpose                        | dtype: str             | unique: 8      | nulls:    0 (0.0%)
+ 20. Loan_Duration_Months                | dtype: int64           | unique: 8      | nulls:    0 (0.0%)
+ 21. Interest_Rate_Proposed_pct          | dtype: float64         | unique: 609    | nulls:    0 (0.0%)
+ 22. Internal_Credit_Score               | dtype: int64           | unique: 462    | nulls:    0 (0.0%)
+ 23. Previous_Default_Flag               | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 24. Branch_Code                         | dtype: str             | unique: 10     | nulls:    0 (0.0%)
+ 25. Loan_Advisor_ID                     | dtype: str             | unique: 30     | nulls:    0 (0.0%)
+ 26. Existing_Loan_Amount_EUR            | dtype: float64         | unique: 375    | nulls:   50 (5.0%)
+ 27. Existing_Loan_Remaining_Months      | dtype: int64           | unique: 60     | nulls:    0 (0.0%)
+ 28. Total_Debt_EUR                      | dtype: int64           | unique: 997    | nulls:    0 (0.0%)
+ 29. Debt_to_Income_Ratio                | dtype: float64         | unique: 995    | nulls:    0 (0.0%)
+ 30. Loan_Amount_Requested_EUR           | dtype: int64           | unique: 988    | nulls:    0 (0.0%)
+ 31. Loan_to_Income_Ratio                | dtype: float64         | unique: 942    | nulls:    0 (0.0%)
+ 32. Risk_Category                       | dtype: category        | unique: 4      | nulls:    0 (0.0%)
+ 33. Credit_Approved                     | dtype: int64           | unique: 2      | nulls:    0 (0.0%)
+ 34. Approved_Loan_Amount_EUR            | dtype: int64           | unique: 490    | nulls:    0 (0.0%)
+ 35. Final_Interest_Rate_pct             | dtype: float64         | unique: 496    | nulls:  504 (50.4%)
+ 36. Predicted_Score_Change              | dtype: int64           | unique: 150    | nulls:    0 (0.0%)
+ 37. Risk_Score_Numeric                  | dtype: int64           | unique: 4      | nulls:    0 (0.0%)
+ 38. Data_Split                          | dtype: str             | unique: 3      | nulls:    0 (0.0%)
+
+2.2 DATA TYPE SUMMARY:
+----------------------------------------------------------------------------------------------------
+   int64: 17 columns
+   float64: 11 columns
+   str: 9 columns
+   category: 1 columns
+
+2.3 NUMERIC COLUMNS STATISTICS (28 columns):
+----------------------------------------------------------------------------------------------------
+Column                                       Min          Max         Mean          Std          25%          50%          75%
+----------------------------------------------------------------------------------------------------
+Age                                        18.00        74.00        46.25        16.29        33.00        46.00        60.25
+Dependents                                  0.00         4.00         1.29         1.15         0.00         1.00         2.00
+Employment_Years                            0.00        50.00        16.76        14.39         5.00        13.00        26.00
+Monthly_Income_EUR                       1200.00     15000.00      3211.70      2332.97      1800.00      2500.00      4000.00
+Property_Value_EUR                      50000.00   1000000.00    178292.94    171672.97     75000.00    100000.00    200000.00
+Years_At_Current_Address                    1.00        29.00        15.31         8.29         8.00        15.00        23.00
+Has_Existing_Loan                           0.00         1.00         0.39         0.49         0.00         0.00         1.00
+Credit_Card_Utilization_pct                 0.20        95.00        48.29        27.05        25.32        48.65        71.97
+Num_Closed_Accounts_Last_Year               0.00         5.00         0.82         1.24         0.00         0.00         1.00
+Num_Late_Payments_Last_2Y                   0.00         6.00         0.58         1.19         0.00         0.00         1.00
+Savings_Account_Balance_EUR                 0.00    150000.00     15066.09     30807.50       500.00      1500.00     10000.00
+Checking_Account_Balance_EUR             -500.00     20000.00      2365.97      4051.79         0.00      1000.00      2500.00
+Has_Other_Bank_Accounts                     0.00         1.00         0.59         0.49         0.00         1.00         1.00
+Loan_Duration_Months                        6.00        72.00        27.37        16.92        12.00        24.00        36.00
+Interest_Rate_Proposed_pct                  3.51        12.50         8.09         2.60         5.83         8.06        10.30
+Internal_Credit_Score                     300.00       849.00       579.64       157.71       444.00       586.00       712.00
+Previous_Default_Flag                       0.00         1.00         0.16         0.37         0.00         0.00         0.00
+Existing_Loan_Amount_EUR                    0.00     24990.00      5172.55      7777.29         0.00         0.00      9552.25
+Existing_Loan_Remaining_Months              0.00        59.00        12.55        19.03         0.00         0.00        24.00
+Total_Debt_EUR                             37.00    531756.00     59187.48     64915.35     19352.75     40120.00     73187.75
+
+2.4 CATEGORICAL COLUMNS STATISTICS (9 columns):
+----------------------------------------------------------------------------------------------------
+   Customer_ID: 1000 unique values | Top: CUST00001:1, CUST00002:1, CUST00003:1
+   Gender: 2 unique values | Top: Male:715, Female:285
+   Marital_Status: 4 unique values | Top: Single:430, Married:398, Divorced:86
+   Job_Type: 6 unique values | Top: Skilled:360, Unskilled:195, Management:178
+   Housing_Type: 4 unique values | Top: Own:573, Rent:310, Free:81
+   Loan_Purpose: 8 unique values | Top: Car:225, Furniture/Equipment:200, Radio/TV:170
+   Branch_Code: 10 unique values | Top: BR005:122, BR009:117, BR004:111
+   Loan_Advisor_ID: 30 unique values | Top: LA017:44, LA013:43, LA001:41
+   Data_Split: 3 unique values | Top: train:700, test:150, validation:150
+
+2.5 MISSING VALUES DETAIL (11 columns with nulls):
+----------------------------------------------------------------------------------------------------
+   Marital_Status: 31 missing (3.1%)
+   Employment_Years: 56 missing (5.6%)
+   Job_Type: 27 missing (2.7%)
+   Housing_Type: 18 missing (1.8%)
+   Property_Value_EUR: 51 missing (5.1%)
+   Credit_Card_Utilization_pct: 54 missing (5.4%)
+   Num_Late_Payments_Last_2Y: 56 missing (5.6%)
+   Savings_Account_Balance_EUR: 43 missing (4.3%)
+   Checking_Account_Balance_EUR: 45 missing (4.5%)
+   Existing_Loan_Amount_EUR: 50 missing (5.0%)
+   Final_Interest_Rate_pct: 504 missing (50.4%)
+
+====================================================================================================
+3. CLASSIFICATION TASK DATA (Credit Approval Prediction)
+====================================================================================================
+
+3.1 DATA SPLITS:
+----------------------------------------------------------------------------------------------------
+   Training Set:   700 samples, 31 features
+   Validation Set: 150 samples, 31 features
+   Test Set:       150 samples, 31 features
+
+3.2 TARGET DISTRIBUTION (Credit_Approved):
+----------------------------------------------------------------------------------------------------
+   Training Set:   Approved=348 (49.7%), Rejected=352 (50.3%)
+   Validation Set: Approved=79 (52.7%), Rejected=71 (47.3%)
+   Test Set:       Approved=69 (46.0%), Rejected=81 (54.0%)
+
+====================================================================================================
+4. REGRESSION TASK DATA (Loan Amount Prediction)
+====================================================================================================
+
+4.1 DATA SPLITS:
+----------------------------------------------------------------------------------------------------
+   Training Set: 348 samples, 31 features
+   Test Set:     69 samples, 31 features
+
+4.2 TARGET STATISTICS (Approved_Loan_Amount_EUR):
+----------------------------------------------------------------------------------------------------
+   Training Set:
+      Min:     €668.00
+      Max:     €100,874.00
+      Mean:    €14,494.38
+      Median:  €9,574.00
+      Std Dev: €15,174.13
+   Test Set:
+      Min:     €631.00
+      Max:     €77,884.00
+      Mean:    €13,104.09
+      Median:  €8,920.00
+      Std Dev: €13,052.39
+
+====================================================================================================
+5. TIME SERIES DATASET
+====================================================================================================
+
+Dataset Shape: 1000 rows × 43 columns
+Time Series Included: True
+Memory Usage: 0.95 MB
+
+5.1 TIME SERIES COLUMNS:
+----------------------------------------------------------------------------------------------------
+   Application_Date: 2024-06-11 to 2026-06-08
+   Year: 3 unique values
+   Month: 12 unique values
+   Quarter: 4 unique values
+   Season: 4 unique values
+
+5.2 SEASONAL DISTRIBUTION:
+----------------------------------------------------------------------------------------------------
+   Spring: 267 applications (26.7%)
+   Winter: 257 applications (25.7%)
+   Fall: 241 applications (24.1%)
+   Summer: 235 applications (23.5%)
+
+5.3 QUARTERLY DISTRIBUTION:
+----------------------------------------------------------------------------------------------------
+   Q1: 248 applications (24.8%)
+   Q2: 278 applications (27.8%)
+   Q3: 213 applications (21.3%)
+   Q4: 261 applications (26.1%)
+
+====================================================================================================
+6. DATA QUALITY REPORT
+====================================================================================================
+
+Duplicate Rows:
+   Standard ML Dataset: 0 duplicates
+   Time Series Dataset: 0 duplicates
+
+Missing Values Summary:
+   Standard ML Dataset: 935 total missing values
+   Time Series Dataset: 918 total missing values
+
+Data Balance Check:
+   Classification Target: BALANCED
+   Approval Rate: 49.7%
+
+====================================================================================================
+7. FILES GENERATED
+====================================================================================================
+
+7.1 RAW DATA FILES (data/raw/):
+----------------------------------------------------------------------------------------------------
+   1. german_credit_ml.csv                                    (188.33 KB)
+   2. german_credit_timeseries.csv                            (215.43 KB)
+   3. german_credit_classification_train.csv                  (114.04 KB)
+   4. german_credit_classification_validation.csv             (25.66 KB)
+   5. german_credit_classification_test.csv                   (24.68 KB)
+   6. german_credit_regression_loan_train.csv                 (58.08 KB)
+   7. german_credit_regression_loan_test.csv                  (11.98 KB)
+
+7.2 REPORT FILES (output/reports/):
+----------------------------------------------------------------------------------------------------
+   1. output/reports/german_credit_debug_report.txt (0.00 KB)
+
+====================================================================================================
+8. DEBUG INFORMATION
+====================================================================================================
+
+Python Version: 3.11.14 (main, Oct  9 2025, 16:16:55) [Clang 17.0.0 (clang-1700.4.4.1)]
+Pandas Version: 3.0.3
+NumPy Version: 2.4.6
+
+System Information:
+   Platform: darwin
+   Project Root: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite
+   Data Raw: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/data/raw
+   Output Dir: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output
+   Reports Dir: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/reports
+
+Generator Status:
+   Data Generation: SUCCESS
+   Train/Test Split: SUCCESS
+   File Saving: SUCCESS
+
+Warnings/Errors:
+   None detected
+
+====================================================================================================
+9. RECOMMENDATIONS FOR MODELING
+====================================================================================================
+
+Classification Task:
+   • Recommended algorithms: RandomForest, XGBoost, Logistic Regression
+   • Evaluation metrics: Accuracy, Precision, Recall, F1-Score, ROC-AUC
+   • Handle class imbalance: Use SMOTE or class weights
+
+Regression Task:
+   • Recommended algorithms: RandomForestRegressor, XGBoost, LightGBM
+   • Evaluation metrics: R², RMSE, MAE, MAPE
+   • Feature scaling: Recommended for linear models
+
+Time Series Task:
+   • Use Application_Date as temporal index
+   • Consider seasonal decomposition
+   • Recommended models: ARIMA, Prophet, LSTM
+
+====================================================================================================
+END OF DEBUG REPORT
+====================================================================================================

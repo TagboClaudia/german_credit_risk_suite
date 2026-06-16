@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "Loan_Amount_Log",
+    "importance": 26.37902474766764,
+    "importance_normalized": 0.2637902474766764
+  },
+  {
+    "feature": "Loan_Amount_Requested_EUR",
+    "importance": 24.191827977156528,
+    "importance_normalized": 0.24191827977156527
+  },
+  {
+    "feature": "Loan_Amount_Sqrt",
+    "importance": 18.125607845409085,
+    "importance_normalized": 0.18125607845409086
+  },
+  {
+    "feature": "Loan_to_Income_Scaled",
+    "importance": 7.165768954164611,
+    "importance_normalized": 0.07165768954164611
+  },
+  {
+    "feature": "Loan_to_Income_Ratio",
+    "importance": 4.971532272671966,
+    "importance_normalized": 0.049715322726719656
+  },
+  {
+    "feature": "Monthly_Income_EUR",
+    "importance": 4.431319072592675,
+    "importance_normalized": 0.04431319072592675
+  },
+  {
+    "feature": "Debt_to_Income_Ratio",
+    "importance": 2.020306736224509,
+    "importance_normalized": 0.02020306736224509
+  },
+  {
+    "feature": "Income_CreditScore_Interaction",
+    "importance": 1.8975052051243597,
+    "importance_normalized": 0.0189750520512436
+  },
+  {
+    "feature": "Total_Debt_EUR",
+    "importance": 1.7777562708363273,
+    "importance_normalized": 0.01777756270836327
+  },
+  {
+    "feature": "Age_to_Income",
+    "importance": 1.5142808067208884,
+    "importance_normalized": 0.015142808067208883
+  },
+  {
+    "feature": "Loan_Duration_Months",
+    "importance": 0.9001104069108159,
+    "importance_normalized": 0.00900110406910816
+  },
+  {
+    "feature": "Interest_Rate_Proposed_pct",
+    "importance": 0.8757171341404817,
+    "importance_normalized": 0.008757171341404817
+  },
+  {
+    "feature": "Debt_to_Income_Ratio_Scaled",
+    "importance": 0.5937744276231842,
+    "importance_normalized": 0.005937744276231842
+  },
+  {
+    "feature": "Credit_Score_Squared",
+    "importance": 0.5325309670433794,
+    "importance_normalized": 0.005325309670433795
+  },
+  {
+    "feature": "Checking_Account_Balance_EUR",
+    "importance": 0.5073934939982727,
+    "importance_normalized": 0.0050739349399827275
+  },
+  {
+    "feature": "Credit_Worthiness",
+    "importance": 0.502792731388605,
+    "importance_normalized": 0.005027927313886051
+  },
+  {
+    "feature": "Employment_Years",
+    "importance": 0.3849588892905723,
+    "importance_normalized": 0.003849588892905723
+  },
+  {
+    "feature": "Property_Value_EUR",
+    "importance": 0.38248839299136933,
+    "importance_normalized": 0.003824883929913693
+  },
+  {
+    "feature": "Dependents_Income_Ratio",
+    "importance": 0.361252284453522,
+    "importance_normalized": 0.00361252284453522
+  },
+  {
+    "feature": "Existing_Loan_Remaining_Months",
+    "importance": 0.3284284629274793,
+    "importance_normalized": 0.003284284629274793
+  }
+]

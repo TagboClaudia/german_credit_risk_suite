@@ -1,0 +1,282 @@
+{
+  "dataset": "classification",
+  "original_columns": -16,
+  "new_columns": 72,
+  "total_columns": 56,
+  "created_features": [
+    "Debt_to_Income_Ratio_Scaled",
+    "Debt_to_Income_Log",
+    "Loan_to_Income_Scaled",
+    "Existing_Loan_to_Income",
+    "Credit_Utilization_Squared",
+    "Age_to_Income",
+    "Age_Employment_Interaction",
+    "Income_CreditScore_Interaction",
+    "Late_Payment_Loan_Interaction",
+    "Dependents_Income_Ratio",
+    "Age_Squared",
+    "Age_Cubed",
+    "Credit_Score_Squared",
+    "Loan_Amount_Log",
+    "Loan_Amount_Sqrt",
+    "Age_Group",
+    "Income_Group",
+    "Credit_Score_Group",
+    "DTI_Group",
+    "Total_Accounts",
+    "Financial_Burden_Score",
+    "Credit_Worthiness",
+    "Combined_Risk_Score",
+    "Payment_History_Score",
+    "Debt_to_Income_Ratio_Scaled",
+    "Debt_to_Income_Log",
+    "Loan_to_Income_Scaled",
+    "Existing_Loan_to_Income",
+    "Credit_Utilization_Squared",
+    "Age_to_Income",
+    "Age_Employment_Interaction",
+    "Income_CreditScore_Interaction",
+    "Late_Payment_Loan_Interaction",
+    "Dependents_Income_Ratio",
+    "Age_Squared",
+    "Age_Cubed",
+    "Credit_Score_Squared",
+    "Loan_Amount_Log",
+    "Loan_Amount_Sqrt",
+    "Age_Group",
+    "Income_Group",
+    "Credit_Score_Group",
+    "DTI_Group",
+    "Total_Accounts",
+    "Financial_Burden_Score",
+    "Credit_Worthiness",
+    "Combined_Risk_Score",
+    "Payment_History_Score",
+    "Debt_to_Income_Ratio_Scaled",
+    "Debt_to_Income_Log",
+    "Loan_to_Income_Scaled",
+    "Existing_Loan_to_Income",
+    "Credit_Utilization_Squared",
+    "Age_to_Income",
+    "Age_Employment_Interaction",
+    "Income_CreditScore_Interaction",
+    "Late_Payment_Loan_Interaction",
+    "Dependents_Income_Ratio",
+    "Age_Squared",
+    "Age_Cubed",
+    "Credit_Score_Squared",
+    "Loan_Amount_Log",
+    "Loan_Amount_Sqrt",
+    "Age_Group",
+    "Income_Group",
+    "Credit_Score_Group",
+    "DTI_Group",
+    "Total_Accounts",
+    "Financial_Burden_Score",
+    "Credit_Worthiness",
+    "Combined_Risk_Score",
+    "Payment_History_Score"
+  ],
+  "feature_stats": {
+    "Debt_to_Income_Ratio_Scaled": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 700,
+      "min": 0.024666666666666667,
+      "max": 35.98166666666667,
+      "mean": 17.863425469387757,
+      "std": 10.316022916158605
+    },
+    "Debt_to_Income_Log": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 700,
+      "min": 0.024367356448294426,
+      "max": 3.61042229435027,
+      "mean": 2.711511551227134,
+      "std": 0.7727566904362547
+    },
+    "Loan_to_Income_Scaled": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 695,
+      "min": 0.5015,
+      "max": 7.998333333333333,
+      "mean": 4.325894526077097,
+      "std": 2.18613112936923
+    },
+    "Existing_Loan_to_Income": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 266,
+      "min": 0.0,
+      "max": 20.280833333333334,
+      "mean": 2.181042371315193,
+      "std": 3.9028629011946636
+    },
+    "Credit_Utilization_Squared": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 462,
+      "min": 4e-06,
+      "max": 0.9025,
+      "mean": 0.30549893714285714,
+      "std": 0.2594895622066837
+    },
+    "Age_to_Income": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 344,
+      "min": 1.2,
+      "max": 61.66666666666667,
+      "mean": 20.075633786848073,
+      "std": 12.513758120117489
+    },
+    "Age_Employment_Interaction": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 440,
+      "min": 0.0,
+      "max": 3650.0,
+      "mean": 777.3157142857143,
+      "std": 750.8330606848448
+    },
+    "Income_CreditScore_Interaction": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 640,
+      "min": 3.6839999999999997,
+      "max": 124.19999999999999,
+      "mean": 19.038380000000004,
+      "std": 16.404273407558424
+    },
+    "Late_Payment_Loan_Interaction": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 7,
+      "min": 0.0,
+      "max": 6.0,
+      "mean": 0.19714285714285715,
+      "std": 0.7204297375485889
+    },
+    "Dependents_Income_Ratio": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 46,
+      "min": 0.0,
+      "max": 1.8181818181818181,
+      "mean": 0.37094419667633954,
+      "std": 0.3875669636821245
+    },
+    "Age_Squared": {
+      "dtype": "int64",
+      "null_count": 0,
+      "unique_count": 57,
+      "min": 324.0,
+      "max": 5476.0,
+      "mean": 2385.1628571428573,
+      "std": 1488.2523665315698
+    },
+    "Age_Cubed": {
+      "dtype": "int64",
+      "null_count": 0,
+      "unique_count": 57,
+      "min": 5832.0,
+      "max": 405224.0,
+      "mean": 133518.85428571427,
+      "std": 113897.4555653298
+    },
+    "Credit_Score_Squared": {
+      "dtype": "int64",
+      "null_count": 0,
+      "unique_count": 393,
+      "min": 90000.0,
+      "max": 720801.0,
+      "mean": 362625.01857142855,
+      "std": 181646.18994212445
+    },
+    "Loan_Amount_Log": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 693,
+      "min": 6.505784060128229,
+      "max": 11.52163740557225,
+      "mean": 9.167522412438661,
+      "std": 0.922648411520845
+    },
+    "Loan_Amount_Sqrt": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 693,
+      "min": 25.84569596664017,
+      "max": 317.6066749928282,
+      "mean": 108.55487240830145,
+      "std": 50.43311373142536
+    },
+    "Age_Group": {
+      "dtype": "category",
+      "null_count": 0,
+      "unique_count": 6
+    },
+    "Income_Group": {
+      "dtype": "category",
+      "null_count": 0,
+      "unique_count": 6
+    },
+    "Credit_Score_Group": {
+      "dtype": "category",
+      "null_count": 0,
+      "unique_count": 5
+    },
+    "DTI_Group": {
+      "dtype": "category",
+      "null_count": 0,
+      "unique_count": 5
+    },
+    "Total_Accounts": {
+      "dtype": "int64",
+      "null_count": 0,
+      "unique_count": 3,
+      "min": 1.0,
+      "max": 3.0,
+      "mean": 1.9814285714285715,
+      "std": 0.6899633746873622
+    },
+    "Financial_Burden_Score": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 23,
+      "min": 0.0125,
+      "max": 1.0,
+      "mean": 0.5369897619047619,
+      "std": 0.10241439861181943
+    },
+    "Credit_Worthiness": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 393,
+      "min": 0.0,
+      "max": 0.9981818181818182,
+      "mean": 0.5117272727272728,
+      "std": 0.285031676813553
+    },
+    "Combined_Risk_Score": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 573,
+      "min": 0.035,
+      "max": 0.8329166666666666,
+      "mean": 0.4207191666666667,
+      "std": 0.12480158936048338
+    },
+    "Payment_History_Score": {
+      "dtype": "float64",
+      "null_count": 0,
+      "unique_count": 7,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.9147619047619047,
+      "std": 0.1847496524746816
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "model_name": "lightgbm",
+  "task_type": "classification",
+  "model_type": "lightgbm",
+  "n_features": 33,
+  "metrics": {
+    "train_accuracy": 0.8,
+    "train_precision": 0.90625,
+    "train_recall": 0.6666666666666666,
+    "train_f1": 0.7682119205298014,
+    "train_score": 0.8,
+    "validation_accuracy": 0.7466666666666667,
+    "validation_precision": 0.8867924528301887,
+    "validation_recall": 0.5949367088607594,
+    "validation_f1": 0.7121212121212122,
+    "validation_score": 0.7466666666666667
+  },
+  "top_features": [
+    {
+      "feature": "Credit_Score_Squared",
+      "importance": 7,
+      "importance_normalized": 0.4117647058823529
+    },
+    {
+      "feature": "Age_to_Income",
+      "importance": 3,
+      "importance_normalized": 0.17647058823529413
+    },
+    {
+      "feature": "Combined_Risk_Score",
+      "importance": 3,
+      "importance_normalized": 0.17647058823529413
+    },
+    {
+      "feature": "Loan_Amount_Log",
+      "importance": 2,
+      "importance_normalized": 0.11764705882352941
+    },
+    {
+      "feature": "Age_Employment_Interaction",
+      "importance": 1,
+      "importance_normalized": 0.058823529411764705
+    },
+    {
+      "feature": "Interest_Rate_Proposed_pct",
+      "importance": 1,
+      "importance_normalized": 0.058823529411764705
+    },
+    {
+      "feature": "Property_Value_EUR",
+      "importance": 0,
+      "importance_normalized": 0.0
+    },
+    {
+      "feature": "Total_Debt_EUR",
+      "importance": 0,
+      "importance_normalized": 0.0
+    },
+    {
+      "feature": "Savings_Account_Balance_EUR",
+      "importance": 0,
+      "importance_normalized": 0.0
+    },
+    {
+      "feature": "Credit_Card_Utilization_pct",
+      "importance": 0,
+      "importance_normalized": 0.0
+    }
+  ]
+}

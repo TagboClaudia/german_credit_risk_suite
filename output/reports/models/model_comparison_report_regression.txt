@@ -1,0 +1,113 @@
+====================================================================================================
+MODEL COMPARISON REPORT - REGRESSION
+====================================================================================================
+Generated: 2026-06-15 20:54:14
+Random Seed: 42
+====================================================================================================
+
+1. MODEL PERFORMANCE SUMMARY
+----------------------------------------------------------------------
+Model                Train Score     Validation Score Best Metric
+----------------------------------------------------------------------
+XGBOOST              0.9999          N/A             N/A
+LIGHTGBM             0.9823          N/A             N/A
+CATBOOST             0.9888          N/A             N/A
+
+2. BEST MODEL
+----------------------------------------------------------------------
+✓ Best Model: XGBOOST_regression
+✓ Best Score: 0.9999
+
+✓ Model Files:
+   - model: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression.joblib
+   - pickle: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression.pkl
+   - metadata: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression_metadata.json
+   - feature_importance: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression_feature_importance.csv
+   - top_features: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression_top_features.json
+   - metrics: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression_metrics.json
+   - config: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression_config.json
+   - summary: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression/xgboost_regression_summary.json
+
+3. FEATURE IMPORTANCE - TOP 10 FEATURES
+----------------------------------------------------------------------
+
+XGBOOST:
+    2. Loan_Amount_Sqrt                              0.315707
+    1. Loan_Amount_Requested_EUR                     0.282008
+    3. Loan_Amount_Log                               0.122251
+    4. Loan_to_Income_Scaled                         0.047246
+   31. Debt_to_Income_Ratio                          0.045999
+    5. Loan_to_Income_Ratio                          0.044763
+   24. Num_Closed_Accounts_Last_Year                 0.023536
+   12. Existing_Loan_to_Income                       0.017312
+    9. Total_Debt_EUR                                0.014115
+   14. Employment_Years                              0.010257
+
+LIGHTGBM:
+    1. Loan_Amount_Requested_EUR                     677.000000
+   29. Interest_Rate_Proposed_pct                    297.000000
+    7. Income_CreditScore_Interaction                197.000000
+   14. Employment_Years                              181.000000
+    2. Loan_Amount_Sqrt                              176.000000
+    9. Total_Debt_EUR                                155.000000
+   31. Debt_to_Income_Ratio                          140.000000
+    6. Monthly_Income_EUR                            130.000000
+    5. Loan_to_Income_Ratio                          127.000000
+   20. Debt_to_Income_Log                            113.000000
+
+CATBOOST:
+    3. Loan_Amount_Log                               26.379025
+    1. Loan_Amount_Requested_EUR                     24.191828
+    2. Loan_Amount_Sqrt                              18.125608
+    4. Loan_to_Income_Scaled                         7.165769
+    5. Loan_to_Income_Ratio                          4.971532
+    6. Monthly_Income_EUR                            4.431319
+   31. Debt_to_Income_Ratio                          2.020307
+    7. Income_CreditScore_Interaction                1.897505
+    9. Total_Debt_EUR                                1.777756
+    8. Age_to_Income                                 1.514281
+
+4. SAVED MODEL LOCATIONS
+----------------------------------------------------------------------
+
+XGBOOST_regression:
+   Directory: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_regression
+   - model: xgboost_regression.joblib
+   - pickle: xgboost_regression.pkl
+   - metadata: xgboost_regression_metadata.json
+   - feature_importance: xgboost_regression_feature_importance.csv
+   - top_features: xgboost_regression_top_features.json
+   - metrics: xgboost_regression_metrics.json
+   - config: xgboost_regression_config.json
+   - summary: xgboost_regression_summary.json
+
+LIGHTGBM_regression:
+   Directory: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/lightgbm_regression
+   - model: lightgbm_regression.joblib
+   - pickle: lightgbm_regression.pkl
+   - metadata: lightgbm_regression_metadata.json
+   - feature_importance: lightgbm_regression_feature_importance.csv
+   - top_features: lightgbm_regression_top_features.json
+   - metrics: lightgbm_regression_metrics.json
+   - config: lightgbm_regression_config.json
+   - summary: lightgbm_regression_summary.json
+
+CATBOOST_regression:
+   Directory: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/catboost_regression
+   - model: catboost_regression.joblib
+   - pickle: catboost_regression.pkl
+   - metadata: catboost_regression_metadata.json
+   - feature_importance: catboost_regression_feature_importance.csv
+   - top_features: catboost_regression_top_features.json
+   - metrics: catboost_regression_metrics.json
+   - config: catboost_regression_config.json
+   - summary: catboost_regression_summary.json
+
+5. RECOMMENDATIONS
+----------------------------------------------------------------------
+✓ Recommended evaluation metrics: R², RMSE, MAE, MAPE
+✓ Consider log transformation for skewed targets
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

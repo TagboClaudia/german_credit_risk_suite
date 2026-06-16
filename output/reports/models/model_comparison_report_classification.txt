@@ -1,0 +1,114 @@
+====================================================================================================
+MODEL COMPARISON REPORT - CLASSIFICATION
+====================================================================================================
+Generated: 2026-06-15 20:54:13
+Random Seed: 42
+====================================================================================================
+
+1. MODEL PERFORMANCE SUMMARY
+----------------------------------------------------------------------
+Model                Train Score     Validation Score Best Metric
+----------------------------------------------------------------------
+XGBOOST              0.9786          0.7600          N/A
+LIGHTGBM             0.8000          0.7467          N/A
+CATBOOST             0.7829          0.7600          N/A
+
+2. BEST MODEL
+----------------------------------------------------------------------
+✓ Best Model: XGBOOST_classification
+✓ Best Score: 0.7600
+
+✓ Model Files:
+   - model: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification.joblib
+   - pickle: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification.pkl
+   - metadata: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification_metadata.json
+   - feature_importance: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification_feature_importance.csv
+   - top_features: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification_top_features.json
+   - metrics: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification_metrics.json
+   - config: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification_config.json
+   - summary: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification/xgboost_classification_summary.json
+
+3. FEATURE IMPORTANCE - TOP 10 FEATURES
+----------------------------------------------------------------------
+
+XGBOOST:
+    2. Internal_Credit_Score                         0.119526
+    1. Credit_Score_Squared                          0.109851
+    3. Credit_Worthiness                             0.070800
+   26. Financial_Burden_Score                        0.030119
+   19. Loan_Amount_Sqrt                              0.028255
+   24. Total_Accounts                                0.027831
+    8. Age_Squared                                   0.027482
+   25. Combined_Risk_Score                           0.027140
+   29. Years_At_Current_Address                      0.027004
+   30. Credit_Card_Utilization_pct                   0.026477
+
+LIGHTGBM:
+    1. Credit_Score_Squared                          7.000000
+   13. Age_to_Income                                 3.000000
+   25. Combined_Risk_Score                           3.000000
+   17. Loan_Amount_Log                               2.000000
+   33. Age_Employment_Interaction                    1.000000
+   27. Interest_Rate_Proposed_pct                    1.000000
+   20. Property_Value_EUR                            0.000000
+   32. Total_Debt_EUR                                0.000000
+   31. Savings_Account_Balance_EUR                   0.000000
+   30. Credit_Card_Utilization_pct                   0.000000
+
+CATBOOST:
+    1. Credit_Score_Squared                          37.108795
+    3. Credit_Worthiness                             27.219166
+    2. Internal_Credit_Score                         12.318598
+   29. Years_At_Current_Address                      5.279437
+   19. Loan_Amount_Sqrt                              4.209304
+   30. Credit_Card_Utilization_pct                   2.317869
+   11. Dependents                                    2.025723
+   14. Checking_Account_Balance_EUR                  2.001690
+    7. Age                                           1.886675
+   26. Financial_Burden_Score                        1.512233
+
+4. SAVED MODEL LOCATIONS
+----------------------------------------------------------------------
+
+XGBOOST_classification:
+   Directory: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/xgboost_classification
+   - model: xgboost_classification.joblib
+   - pickle: xgboost_classification.pkl
+   - metadata: xgboost_classification_metadata.json
+   - feature_importance: xgboost_classification_feature_importance.csv
+   - top_features: xgboost_classification_top_features.json
+   - metrics: xgboost_classification_metrics.json
+   - config: xgboost_classification_config.json
+   - summary: xgboost_classification_summary.json
+
+LIGHTGBM_classification:
+   Directory: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/lightgbm_classification
+   - model: lightgbm_classification.joblib
+   - pickle: lightgbm_classification.pkl
+   - metadata: lightgbm_classification_metadata.json
+   - feature_importance: lightgbm_classification_feature_importance.csv
+   - top_features: lightgbm_classification_top_features.json
+   - metrics: lightgbm_classification_metrics.json
+   - config: lightgbm_classification_config.json
+   - summary: lightgbm_classification_summary.json
+
+CATBOOST_classification:
+   Directory: /Volumes/Intenso/my_work_spaces/machine learning/german_credit_risk_suite/output/models/catboost_classification
+   - model: catboost_classification.joblib
+   - pickle: catboost_classification.pkl
+   - metadata: catboost_classification_metadata.json
+   - feature_importance: catboost_classification_feature_importance.csv
+   - top_features: catboost_classification_top_features.json
+   - metrics: catboost_classification_metrics.json
+   - config: catboost_classification_config.json
+   - summary: catboost_classification_summary.json
+
+5. RECOMMENDATIONS
+----------------------------------------------------------------------
+✓ Recommended evaluation metrics: Accuracy, Precision, Recall, F1-Score, ROC-AUC
+✓ For production, use the best model for inference
+✓ Models are saved in both .joblib and .pkl formats
+
+====================================================================================================
+END OF REPORT
+====================================================================================================
