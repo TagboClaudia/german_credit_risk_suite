@@ -132,7 +132,7 @@ The German Credit Risk Suite solves these challenges through:
 ## 🏗️ Solution Architecture
 
 ### Complete Pipeline Overview
-
+![german_credit_risk_ml_pipeline.png](data/german_credit_risk_ml_pipeline.png)
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                         GERMAN CREDIT RISK SUITE                            │
